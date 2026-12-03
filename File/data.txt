@@ -1,0 +1,6 @@
+1 Ram 98.00
+2 SHyam 78.00
+3 Manan 75.00
+4 Raj 78.00
+5 Priya 98.00
+6 Jiya 67.00
